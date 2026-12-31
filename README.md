@@ -1,4 +1,4 @@
-# PRA-Garden / PRA-Field 0.2a
+# PRA-Garden / PRA-Field 0.2a / PRA-Familiarity
 ## Learning constraints of persistent entities
 
 A deliberately small continuation of PRA-Field 0.1 (https://github.com/guntisx/PRA_TextWorld). The objective is to separate transferable knowledge from familiarity with a particular independent entity and from its transient state. This is a research prototype, not a demonstration of general spatial intelligence.
